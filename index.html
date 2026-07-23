@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Bubuu ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+    height:100vh;
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(120deg,
+    #ffb6d9,
+    #ffd6ec,
+    #ff8fc7);
+
+    background-size:300% 300%;
+
+    animation:bg 10s infinite alternate;
+
+}
+
+
+@keyframes bg{
+
+0%{
+background-position:left;
+}
+
+100%{
+background-position:right;
+}
+
+}
+
+
+
+/* Loading */
+
+#loading{
+
+position:fixed;
+inset:0;
+
+background:#ff8fc7;
+
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+
+color:white;
+font-size:22px;
+
+z-index:10;
+
+}
+
+
+
+.loader{
+
+width:65px;
+height:65px;
+
+border-radius:50%;
+
+border:6px solid #ffffff55;
+
+border-top:6px solid white;
+
+animation:spin 1s linear infinite;
+
+margin-bottom:20px;
+
+}
+
+
+@keyframes spin{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+
+
+
+
+/* Floating Hearts */
+
+
+#hearts span{
+
+position:absolute;
+
+bottom:-30px;
+
+animation:heart 6s linear infinite;
+
+font-size:25px;
+
+}
+
+
+@keyframes heart{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+
+100%{
+
+transform:translateY(-110vh);
+
+opacity:0;
+
+}
+
+}
+
+
+
+
+/* Glass Card */
+
+
+.card{
+
+width:90%;
+max-width:420px;
+
+padding:35px 25px;
+
+border-radius:30px;
+
+text-align:center;
+
+color:white;
+
+
+background:
+rgba(255,255,255,0.18);
+
+
+backdrop-filter:blur(15px);
+
+
+box-shadow:
+0 15px 40px rgba(0,0,0,.18);
+
+
+display:none;
+
+
+animation:show .8s;
+
+}
+
+
+
+@keyframes show{
+
+from{
+
+transform:scale(.7);
+
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+
+
+h1{
+
+font-size:32px;
+
+margin-bottom:15px;
+
+}
+
+
+h2{
+
+font-size:22px;
+
+margin-bottom:20px;
+
+}
+
+
+
+p{
+
+line-height:1.7;
+
+font-size:16px;
+
+}
+
+
+
+
+input{
+
+width:100%;
+
+padding:14px;
+
+border:none;
+
+outline:none;
+
+border-radius:30px;
+
+margin:20px 0;
+
+text-align:center;
+
+font-size:16px;
+
+}
+
+
+
+
+button{
+
+padding:14px 25px;
+
+border:none;
+
+border-radius:30px;
+
+background:#ff4f9a;
+
+color:white;
+
+font-size:16px;
+
+cursor:pointer;
+
+margin:8px;
+
+transition:.3s;
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+
+
+.lock{
+
+background:#ffffff33;
+
+cursor:not-allowed;
+
+}
+
+
+
+#error{
+
+margin-top:10px;
+
+}
+
+
+
+.small{
+
+font-size:13px;
+
+margin-top:15px;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- Loading -->
+
+<div id="loading">
+
+<div class="loader"></div>
+
+Creating your surprise ❤️
+
+</div>
+
+
+
+<!-- Hearts -->
+
+<div id="hearts"></div>
+
+
+
+
+<!-- Password Page -->
+
+
+<div class="card" id="login">
+
+
+<h1>
+🔐 Secret Entry
+</h1>
+
+
+<p>
+
+Only my Bubuu can open this 💖
+
+<br><br>
+
+<strong>Hint 💕</strong>
+
+<br>
+
+"The new nickname Arnav is always calling you these days..."
+
+</p>
+
+
+
+<input id="password"
+placeholder="Enter nickname">
+
+
+<button onclick="openPage()">
+
+Unlock ❤️
+
+</button>
+
+
+<p id="error"></p>
+
+
+</div>
+
+
+
+
+
+
+<!-- Main Page -->
+
+
+<div class="card" id="home">
+
+
+<h1>
+Hii maza Bubuuuu 🥹❤️
+</h1>
+
+
+<h2>
+Happppiesttt Birthdayyy Dearrr!! 🎂✨
+</h2>
+
+
+
+<p>
+
+You know what makes you special?
+
+You became my safe place without even trying.
+
+The person I can talk to,
+laugh with,
+and share little moments with.
+
+You make normal days feel special.
+
+Today is your day...
+so smile a little extra because someone is celebrating you from their heart ❤️
+
+</p>
+
+
+
+
+<button onclick="begin()">
+
+✨ Let's Begin
+
+</button>
+
+
+
+<button class="lock" onclick="locked()">
+
+🎁 Tomorrow's Surprise Gift 🔒
+
+</button>
+
+
+
+<p class="small">
+
+(Your patience will be rewarded 🤭)
+
+</p>
+
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+// Loading
+
+setTimeout(()=>{
+
+document.getElementById("loading")
+.style.display="none";
+
+
+document.getElementById("login")
+.style.display="block";
+
+
+},2200);
+
+
+
+
+// Floating hearts
+
+
+setInterval(()=>{
+
+
+let h=document.createElement("span");
+
+
+h.innerHTML=
+["❤️","💖","💕","✨"]
+[Math.floor(Math.random()*4)];
+
+
+h.style.left=
+Math.random()*100+"vw";
+
+
+h.style.animationDuration=
+(4+Math.random()*4)+"s";
+
+
+document.getElementById("hearts")
+.appendChild(h);
+
+
+
+setTimeout(()=>{
+
+h.remove();
+
+},7000);
+
+
+
+},400);
+
+
+
+
+
+</script>
+
+
+
+</body>
+</html>
+<!-- ================= PART 2 ================= -->
+
+
+<style>
+
+#popup{
+
+position:fixed;
+
+top:50%;
+left:50%;
+
+transform:translate(-50%,-50%) scale(.7);
+
+width:90%;
+max-width:380px;
+
+padding:30px;
+
+background:
+rgba(255,255,255,.95);
+
+color:#ff4f9a;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:
+0 15px 40px rgba(0,0,0,.25);
+
+display:none;
+
+z-index:20;
+
+animation:popup .5s forwards;
+
+}
+
+
+@keyframes popup{
+
+to{
+
+transform:
+translate(-50%,-50%)
+scale(1);
+
+}
+
+}
+
+
+
+.spark{
+
+position:fixed;
+
+width:8px;
+
+height:8px;
+
+background:white;
+
+border-radius:50%;
+
+pointer-events:none;
+
+animation:spark .6s forwards;
+
+}
+
+
+@keyframes spark{
+
+to{
+
+transform:translateY(-40px);
+
+opacity:0;
+
+}
+
+}
+
+
+
+.explosion{
+
+position:fixed;
+
+font-size:35px;
+
+animation:explode 1.2s forwards;
+
+}
+
+
+@keyframes explode{
+
+0%{
+
+transform:scale(0);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translateY(-150px)
+scale(2);
+
+opacity:0;
+
+}
+
+}
+
+
+
+</style>
+
+
+
+
+<div id="popup">
+
+
+<h2>
+Bubuuuu 🥹❤️
+</h2>
+
+
+<p>
+
+Before we continue...
+
+I just want you to know something.
+
+
+<br><br>
+
+
+This little surprise may not be the biggest gift...
+
+but every click,
+every animation,
+every small detail...
+
+was made while thinking about you ❤️
+
+
+<br><br>
+
+
+You became my safe place.
+
+Someone who makes normal moments special.
+
+Someone whose smile can instantly make my day better.
+
+
+<br><br>
+
+
+So today...
+
+forget everything else.
+
+Smile more.
+Laugh more.
+
+Because today is YOUR day 🎂✨
+
+
+</p>
+
+
+<button onclick="closePopup()">
+
+Continue 💖
+
+</button>
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+// Password
+
+
+function openPage(){
+
+
+let pass=
+document.getElementById("password")
+.value
+.toLowerCase();
+
+
+
+if(pass=="bubu"){
+
+
+document.getElementById("login")
+.style.display="none";
+
+
+document.getElementById("home")
+.style.display="block";
+
+
+}
+
+else{
+
+
+document.getElementById("error")
+.innerHTML=
+"Wrong nickname Bubuu 🥺❤️";
+
+
+}
+
+
+}
+
+
+
+
+
+// Locked gift
+
+
+function locked(){
+
+
+alert(`🎁 Oiii Bubuuuu 🤭❤️
+
+
+This gift is sleeping right now 😴
+
+
+You have to wait till tomorrow...
+
+
+Good things need a little patience ✨
+
+`);
+
+}
+
+
+
+
+
+// Begin button
+
+
+function begin(){
+
+
+fireworks();
+
+confetti();
+
+
+
+setTimeout(()=>{
+
+
+document.getElementById("popup")
+.style.display="block";
+
+
+},800);
+
+
+
+}
+
+
+
+
+
+function closePopup(){
+
+
+document.getElementById("popup")
+.style.display="none";
+
+
+alert(
+"Yayyy Bubuuuu ❤️✨\n\nYour surprise journey begins now 🎂"
+);
+
+
+}
+
+
+
+
+
+
+
+// Fireworks
+
+
+function fireworks(){
+
+
+for(let i=0;i<45;i++){
+
+
+let e=document.createElement("div");
+
+
+e.className="explosion";
+
+
+e.innerHTML=
+["🎇","✨","💖","⭐"]
+[Math.floor(Math.random()*4)];
+
+
+
+e.style.left=
+Math.random()*100+"vw";
+
+
+e.style.top=
+Math.random()*70+"vh";
+
+
+
+document.body.appendChild(e);
+
+
+
+setTimeout(()=>{
+
+e.remove();
+
+},1200);
+
+
+
+}
+
+
+}
+
+
+
+
+
+// Confetti
+
+
+function confetti(){
+
+
+for(let i=0;i<100;i++){
+
+
+let c=document.createElement("div");
+
+
+c.innerHTML=
+["🎊","🎉","💗"]
+[Math.floor(Math.random()*3)];
+
+
+c.style.position="fixed";
+
+c.style.top="-20px";
+
+c.style.left=
+Math.random()*100+"vw";
+
+
+c.style.fontSize=
+15+Math.random()*20+"px";
+
+
+c.style.animation=
+"fall 3s linear";
+
+
+document.body.appendChild(c);
+
+
+
+setTimeout(()=>{
+
+c.remove();
+
+},3000);
+
+
+
+}
+
+
+}
+
+
+
+
+
+// Sparkle cursor
+
+
+document.addEventListener("mousemove",(e)=>{
+
+
+let s=document.createElement("div");
+
+
+s.className="spark";
+
+
+s.style.left=e.clientX+"px";
+
+s.style.top=e.clientY+"px";
+
+
+document.body.appendChild(s);
+
+
+
+setTimeout(()=>{
+
+s.remove();
+
+},600);
+
+
+
+});
+
+
+
+</script>
+<!-- ================= PART 3 ================= -->
+
+
+<style>
+
+
+#celebrate{
+
+position:fixed;
+
+inset:0;
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+linear-gradient(
+135deg,
+#ffb6d9,
+#ff8fc7
+);
+
+z-index:15;
+
+overflow:hidden;
+
+}
+
+
+
+.celebrate-box{
+
+width:90%;
+
+max-width:430px;
+
+padding:30px;
+
+background:
+rgba(255,255,255,.18);
+
+backdrop-filter:blur(15px);
+
+border-radius:30px;
+
+text-align:center;
+
+color:white;
+
+animation:show .8s;
+
+}
+
+
+
+.big{
+
+font-size:35px;
+
+font-weight:bold;
+
+}
+
+
+
+.envelope{
+
+margin:25px auto;
+
+width:180px;
+
+height:120px;
+
+background:#ff4f9a;
+
+border-radius:10px;
+
+position:relative;
+
+cursor:pointer;
+
+transition:.6s;
+
+}
+
+
+
+.envelope:before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+border-left:90px solid transparent;
+
+border-right:90px solid transparent;
+
+border-top:60px solid #ff87bd;
+
+}
+
+
+
+.envelope:hover{
+
+transform:rotateX(20deg) scale(1.05);
+
+}
+
+
+
+
+.letter{
+
+display:none;
+
+background:white;
+
+color:#555;
+
+padding:25px;
+
+border-radius:20px;
+
+line-height:1.7;
+
+max-height:350px;
+
+overflow:auto;
+
+}
+
+
+
+#loadingGift{
+
+display:none;
+
+font-size:20px;
+
+}
+
+
+
+.finalHeart{
+
+position:fixed;
+
+bottom:-20px;
+
+animation:endHeart 5s linear;
+
+}
+
+
+
+@keyframes endHeart{
+
+to{
+
+transform:translateY(-110vh);
+
+opacity:0;
+
+}
+
+}
+
+
+
+</style>
+
+
+
+
+<div id="celebrate">
+
+
+<div class="celebrate-box">
+
+
+<div class="big">
+
+Happy Birthday<br>
+
+Bubuuuu ❤️🎂
+
+</div>
+
+
+<p>
+
+The special moment is here ✨
+
+</p>
+
+
+
+<div class="envelope"
+onclick="openLetter()">
+
+</div>
+
+
+<div class="letter" id="letter">
+
+
+<h2>
+For My Bubuu ❤️
+</h2>
+
+
+<p>
+
+
+Happiest Birthdayyy Dearrr 🥹❤️
+
+
+<br><br>
+
+
+I don't know if words can explain how special you are...
+
+but I hope this little surprise reminds you of one thing:
+
+You matter.
+
+A lot.
+
+
+<br><br>
+
+
+You became someone who brings happiness into ordinary days.
+
+Someone whose presence feels comforting.
+
+Someone who feels like a safe place.
+
+
+<br><br>
+
+
+On your birthday, I just want you to smile more,
+laugh more,
+and always remember how amazing you are.
+
+
+<br><br>
+
+
+Thank you for being you ❤️
+
+
+<br><br>
+
+
+Now...
+
+are you ready for the final surprise? 🤭
+
+
+</p>
+
+
+<button onclick="finalGift()">
+
+🎁 Open Final Surprise
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<script>
+
+
+
+// Show celebration after popup continue
+
+
+let oldClose=closePopup;
+
+
+closePopup=function(){
+
+
+document.getElementById("popup")
+.style.display="none";
+
+
+document.getElementById("celebrate")
+.style.display="flex";
+
+
+confetti();
+
+
+};
+
+
+
+
+
+// Envelope
+
+
+function openLetter(){
+
+
+document.querySelector(".envelope")
+.style.transform=
+"rotateX(180deg)";
+
+
+
+setTimeout(()=>{
+
+
+document.getElementById("letter")
+.style.display="block";
+
+
+},500);
+
+
+
+}
+
+
+
+
+// Final surprise
+
+
+function finalGift(){
+
+
+let box=document.getElementById("loadingGift");
+
+
+alert(
+"🎁 Preparing your surprise...\n\nCalculating happiness level... ❤️"
+);
+
+
+
+setTimeout(()=>{
+
+
+alert(
+"99% complete...\n\nReason for delay:\nToo much cuteness detected 😂❤️"
+);
+
+
+
+setTimeout(()=>{
+
+
+window.open(
+"birthday-video.mp4",
+"_blank"
+);
+
+
+// Change birthday-video.mp4
+// to your actual video name
+
+
+
+},2000);
+
+
+
+},2000);
+
+
+
+}
+
+
+
+
+// Ending hearts
+
+
+setInterval(()=>{
+
+
+if(document.getElementById("celebrate")
+.style.display!="flex")
+
+return;
+
+
+
+let h=document.createElement("div");
+
+
+h.className="finalHeart";
+
+
+h.innerHTML=
+["❤️","💖","💕","✨"]
+[Math.floor(Math.random()*4)];
+
+
+h.style.left=
+Math.random()*100+"vw";
+
+
+h.style.fontSize=
+20+Math.random()*25+"px";
+
+
+
+document.body.appendChild(h);
+
+
+
+setTimeout(()=>{
+
+h.remove();
+
+},5000);
+
+
+
+},300);
+
+
+
+</script>
